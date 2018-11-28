@@ -26,5 +26,7 @@ the full command would then be
 
 
 %TODO: Add concrete example
+
 %TODO: Add example of reading out the result
+
 %TODO: add troubleshooting section
