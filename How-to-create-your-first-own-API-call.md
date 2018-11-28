@@ -1,6 +1,6 @@
 **Prerequisite:** you have established a connection to your Fritz!Box and the library object is called _connection_.
 
-Start at https://192.168.179.1:49443/tr64desc.xml (assuming the default IP for your fbox). Most browsers should display a [XML](https://en.wikipedia.org/wiki/XML)-structure. Then go to the service-element containing the serviceType-tag with a content that sound like what you want. I.e. 'urn:dslforum-org:service:WANDSLInterfaceConfig:1'. Next, check the value of the associated SCPDURL-tag. I.e. '/wandslifconfigSCPD.xml', so if you head over to https://192.168.179.1:49443/wandslifconfigSCPD.xml you see what actions are available on this service. You see for instance, that in this case there is a service called 'GetInfo', so I know I could call this service with
+Start at https://192.168.179.1:49443/tr64desc.xml (assuming the default IP for your fbox) to find an overview over the services available on your fritz!box [API](https://en.wikipedia.org/wiki/Application_programming_interface). Most browsers should display a [XML](https://en.wikipedia.org/wiki/XML)-structure. Then go to the service-element containing the serviceType-tag with a content that sound like what you want. I.e. 'urn:dslforum-org:service:WANDSLInterfaceConfig:1'. Next, check the value of the associated SCPDURL-tag. I.e. '/wandslifconfigSCPD.xml', so if you head over to https://192.168.179.1:49443/wandslifconfigSCPD.xml you see what actions are available on this service. You see for instance, that in this case there is a service called 'GetInfo', so I know I could call this service with
 
     connection.action("urn:dslforum-org:service:WANDSLInterfaceConfig:1", "GetInfo", params, a, req, b);
 
@@ -27,3 +27,4 @@ the full command would then be
 
 %TODO: Add concrete example
 %TODO: Add example of reading out the result
+%TODO: add troubleshooting section
