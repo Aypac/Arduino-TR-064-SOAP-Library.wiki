@@ -11,4 +11,4 @@ Check the routers log. This can be accessed via the routers UI (usually via [192
 Check your API call, as outlined [here](/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-to-create-your-first-own-API-call).
 
 ## Check Issue and Wiki section on github
-See if there is a fitting [Wiki-article](/Aypac/Arduino-TR-064-SOAP-Library/wiki) or [open issue](/Aypac/Arduino-TR-064-SOAP-Library/issues). Otherwise feel free to [open](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/issues/new) one!
+See if there is a fitting [Wiki-article](/Aypac/Arduino-TR-064-SOAP-Library/wiki) or [open issue](/Aypac/Arduino-TR-064-SOAP-Library/issues). Otherwise feel free to [open](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/issues/new) one! Please also open an issue or write a wiki page, if you figured something out, you think others can benefit from.
