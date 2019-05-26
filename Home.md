@@ -6,5 +6,10 @@ This is very early work-in-progress.
 * [How to create your own API call](/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-to-create-your-first-own-API-call)
 
 ## Q&A / Debugging
-* [Q: I want to use DECT phones with this library, but it is not working!](/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-I-want-to-use-DECT-phones-with-this-library,-but-it-is-not-working!)
+* [Q: How do I configure my router for first use?](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-How-do-I-configure-my-Fritz!Box%3F) and different questions with same answer:
+    * Q: I try to connect to my router, but getting a 503 error.
+    * Q: None of the examples works!
+* [Q: How to configure my router to be able to use DECT phones with this library?](/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-I-want-to-use-DECT-phones-with-this-library,-but-it-is-not-working!) and different question with same answer:
+    * Q: I want to use DECT phones with this library, but it is not working!
+    * Q: The doorbell example does not work!
 * [Q: My code is compiling, but not working. How can I debug it?](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-My-code-is-compiling,-but-not-working.-How-can-I-debug-it%3F)
