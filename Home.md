@@ -2,6 +2,8 @@ Welcome to the Arduino-TR-064-SOAP-Library wiki!
 
 This is very early work-in-progress.
 
+[Here](https://aypac.github.io/Arduino-TR-064-SOAP-Library/html/class_t_r064.html) you can find the documentation of the main class.
+
 ## How-To's
 * [How to create your own API call](/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-to-create-your-first-own-API-call)
 
