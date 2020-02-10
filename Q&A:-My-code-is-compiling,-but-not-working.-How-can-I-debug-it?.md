@@ -1,8 +1,8 @@
 ## Prerequisite
-1. Make sure you are directly connected¹ to the WIFI of the device hosting the TR-064 server (typically the router)
-2. Make sure you are NOT using the guest WIFI with the ESP you are working with.
-3. Read and try to understand the error output of the device.
-4. Make sure to run the latest (release) version of the library.
+1. Make sure that your ESP is directly connected¹ to the WIFI of the device hosting the TR-064 server (typically the router)
+2. Make sure that your ESP is NOT using the guest WIFI.
+3. Read and try to understand the error output of the ESP.
+4. Make sure to run the [latest (release) version](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/releases) of the library.
 5. Check if the [the user rights for the account you created](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-How-do-I-configure-my-Fritz!Box%3F) are sufficient.
 
 _¹ in theory, it should not be a problem to be connected via a repeater, but better be safe and exclude this._
