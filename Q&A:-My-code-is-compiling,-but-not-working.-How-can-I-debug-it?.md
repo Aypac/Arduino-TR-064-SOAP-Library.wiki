@@ -5,7 +5,7 @@
 4. Make sure to run the latest (release) version of the library.
 5. Check if the [the user rights for the account you created](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-How-do-I-configure-my-Fritz!Box%3F) are sufficient.
 
-¹ it should not be a problem in theory to be connected via a repeater, but better be safe and exclude this.
+_¹ in theory, it should not be a problem to be connected via a repeater, but better be safe and exclude this._
 
 ## Debug printouts
 First of all, it is usually worth checking weather the lines you want to call are actually being called. This can easily be achieved by adding `Serial.println` directly after the command in question. Here, you can also easily check if variables really have the value you expect them to have.
