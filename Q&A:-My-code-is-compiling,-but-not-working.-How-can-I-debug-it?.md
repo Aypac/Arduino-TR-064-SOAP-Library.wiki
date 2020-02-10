@@ -1,3 +1,12 @@
+## Prerequisite
+1. Make sure you are directly connected* to the WIFI of the device hosting the TR-064 server (typically the router)
+2. Make sure you are NOT using the guest WIFI with the ESP you are working with.
+3. Read and try to understand the error output of the device.
+4. Make sure to run the latest (release) version of the library.
+5. Check if the [the user rights for the account you created](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-How-do-I-configure-my-Fritz!Box%3F) are sufficient.
+
+* it should not be a problem in theory to be connected via a repeater, but better be safe and exclude this.
+
 ## Debug printouts
 First of all, it is usually worth checking weather the lines you want to call are actually being called. This can easily be achieved by adding `Serial.println` directly after the command in question. Here, you can also easily check if variables really have the value you expect them to have.
 
