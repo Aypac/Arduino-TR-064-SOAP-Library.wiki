@@ -5,5 +5,6 @@ I therefore advice to configure your device to use an account that only has the 
 ![Fritz!Box interface](https://user-images.githubusercontent.com/10585956/58384698-223a5f80-7fe5-11e9-8fd3-951feb9298f8.jpg)
 
 (Be aware that you might have to switch to the advanced view of your router configuration interface)
+Note, that the username `dslf-reset` is not supported.
 
 Make sure to also check "Access from the Internet allowed" if you want to use the device from anywhere but the internal network. It might be additionally necessary to follow [these steps](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-I-want-to-use-DECT-phones-with-this-library,-but-it-is-not-working!) if you want to use DECT phones.
