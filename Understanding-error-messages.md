@@ -25,3 +25,6 @@ From [first steps user guide](https://avm.de/fileadmin/user_upload/Global/Servic
 
 ## µController errors
 For ESPs see [here](https://github.com/SuperHouse/esp-open-rtos/wiki/Crash-Dumps).
+
+**Possible fix:** First ensure you have a really good power supply. This often causes issues. You might have to try different ones.
+If that does not help, this is tricky. If you believe it has something to do with this library, you can always [open an issue](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/issues/new).
