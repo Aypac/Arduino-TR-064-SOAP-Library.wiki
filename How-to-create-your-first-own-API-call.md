@@ -30,3 +30,6 @@ the full command would then be
 %TODO: Add example of reading out the result
 
 %TODO: add troubleshooting section
+Try to send manual requests from your browser to the API and check if the fbox gives the right replies or if something is wrong with the library. I used to do this when developing this library, using some SOAP browser add-on. You can generate the required Nonces with this website (if you trust me enough to enter your password there):
+http://aypac.de/tr064_nonce.php?realm=_&uid=_&pw=_&sn=_
+(replace the `_` accordingly)
