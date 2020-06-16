@@ -18,9 +18,9 @@ From [first steps user guide](https://avm.de/fileadmin/user_upload/Global/Servic
 <tr><td>401</td><td>unauthorized, unknown or obsolete action</td><td></td></tr>
 <tr><td>402</td><td>number of arguments for an action is not as expected or an unexpected argument is used</td><td></td></tr>
 <tr><td>606</td><td>Action not authorized</td><td>user is authenticated but has not the needed rights</td></tr>
-<tr><td>866</td><td>second factor authentication required</td><td>action needs 2FA (not supported yet)</td></tr>
-<tr><td>867</td><td>second factor authentication blocked</td><td>action needs 2FA (not supported yet)</td></tr>
-<tr><td>868</td><td>second factor authentication busy</td><td>action needs 2FA (not supported yet)</td></tr>
+<tr><td>866</td><td>Second factor authentication (2FA) required</td><td>Action needs 2FA (not supported by library yet)</td></tr>
+<tr><td>867</td><td>2FA blocked</td><td>Action needs 2FA (not supported by library yet)</td></tr>
+<tr><td>868</td><td>2FA busy</td><td>Action needs 2FA (not supported by library yet)</td></tr>
 </table>
 
 ## µController errors
