@@ -14,9 +14,9 @@ We mostly get 500 errors, when the request is not valid in some way (e.g. asking
 From [first steps user guide](https://avm.de/fileadmin/user_upload/Global/Service/Schnittstellen/AVM_TR-064_first_steps.pdf), unless otherwise stated.
 <table>
 <tr><th>Code</th><th>Meaning</th><th>Note</th></tr>
-<tr><td>503</td><td>service unavailable</td><td>The service may use HTTP status code 503 instead of 401 if too many unauthenticated requests from one client are made</td></tr>
-<tr><td>401</td><td>unauthorized, unknown or obsolete action</td><td></td></tr>
-<tr><td>402</td><td>number of arguments for an action is not as expected or an unexpected argument is used</td><td></td></tr>
+<tr><td>503</td><td>Service unavailable</td><td>The service may use HTTP status code 503 instead of 401 if too many unauthenticated requests from one client are made</td></tr>
+<tr><td>401</td><td>Unauthorized, unknown or obsolete action</td><td></td></tr>
+<tr><td>402</td><td>Number of arguments for an action is not as expected or an unexpected argument is used</td><td></td></tr>
 <tr><td>606</td><td>Action not authorized</td><td>user is authenticated but has not the needed rights</td></tr>
 <tr><td>866</td><td>Second factor authentication (2FA) required</td><td>Action needs 2FA (not supported by library yet)</td></tr>
 <tr><td>867</td><td>2FA blocked</td><td>Action needs 2FA (not supported by library yet)</td></tr>
