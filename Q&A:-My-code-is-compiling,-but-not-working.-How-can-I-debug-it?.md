@@ -1,5 +1,5 @@
 ## Prerequisite
-1. Make sure that your ESP is directly connected¹ to the WIFI of the device hosting the TR-064 server (typically the router)
+1. Make sure that your ESP is directly connected¹ to the WIFI of the device hosting the TR-064 server (typically the router). You can do that by checking if the ESP shows up in the list of devices of the TR-064 server.
 2. Make sure that your ESP is NOT using the guest WIFI.
 3. Read and try to understand the error output of the ESP.
 4. Make sure to run the [latest (release) version](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/releases) of the library.
