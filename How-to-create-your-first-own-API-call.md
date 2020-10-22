@@ -1,5 +1,6 @@
 **Prerequisite:** you have established a connection to your Fritz!Box and the library object is called _connection_.
 
+
 Start at https://192.168.179.1:49443/tr64desc.xml (assuming the default IP for your fbox) to find an overview over the services available on your fritz!box [API](https://en.wikipedia.org/wiki/Application_programming_interface). Most browsers should display a [XML](https://en.wikipedia.org/wiki/XML)-structure. Then go to the service-element containing the serviceType-tag with a content that sound like what you want. I.e. 'urn:dslforum-org:service:WANDSLInterfaceConfig:1'. Next, check the value of the associated SCPDURL-tag. I.e. '/wandslifconfigSCPD.xml', so if you head over to https://192.168.179.1:49443/wandslifconfigSCPD.xml you see what actions are available on this service. You see for instance, that in this case there is a service called 'GetInfo', so I know I could call this service with
 
     connection.action("urn:dslforum-org:service:WANDSLInterfaceConfig:1", "GetInfo", params, a, req, b);
@@ -31,4 +32,6 @@ the full command would then be
 
 **%TODO: add troubleshooting section**
 
-To debug, you can try to send manual requests from your browser to the API and check if the fbox gives the right replies. I used to do this when developing this library, using some SOAP browser add-on. You can generate the required Nonces with [this website](http://aypac.de/tr064_nonce.php?realm=_&uid=_&pw=_&sn=_) (just replace the `_` in the URL accordingly).
+**Note: ** it helps for this section to understand [how the TR 064 protocol works](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-does-the-TR-064-protocol-work%3F), but is not strictly required.
+
+To debug, you can try to send manual requests from your browser to the API and check if the fbox gives the right replies. I used to do this when developing this library, using some SOAP browser add-on. If you trust me enough (of change passwords in-between), you can generate the required Nonces with [this website](http://aypac.de/tr064_nonce.php?realm=_&uid=_&pw=_&sn=_) (just replace the `_` in the URL accordingly).
