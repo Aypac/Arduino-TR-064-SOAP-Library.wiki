@@ -34,4 +34,4 @@ the full command would then be
 
 **Note: ** it helps for this section to understand [how the TR 064 protocol works](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-does-the-TR-064-protocol-work%3F), but is not strictly required.
 
-To debug, you can try to send manual requests from your browser to the API and check if the fbox gives the right replies. I used to do this when developing this library, using some SOAP browser add-on. If you trust me enough (of change passwords in-between), you can generate the required Nonces with [this website](http://aypac.de/tr064_nonce.php?realm=_&uid=_&pw=_&sn=_) (just replace the `_` in the URL accordingly).
+To debug, you can try to send manual requests from your browser to the API and check if the fbox gives the right replies. I used to do this when developing this library, using some SOAP browser add-on. If you trust me enough (of change passwords in-between), you can generate the required auth codes with [this website](http://aypac.de/tr064_nonce.php?realm=_&uid=_&pw=_&sn=_) (just replace the `_` in the URL accordingly).
