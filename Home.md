@@ -16,3 +16,4 @@ This is very early work-in-progress.
     * Q: I want to use DECT phones with this library, but it is not working!
     * Q: The doorbell example does not work!
 * [Q: My code is compiling, but not working. How can I debug it?](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-My-code-is-compiling,-but-not-working.-How-can-I-debug-it%3F)
+* [Q: How does the TR 064 protocol work?](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-does-the-TR-064-protocol-work%3F)
