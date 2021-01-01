@@ -31,5 +31,5 @@ For ESPs see [here](https://github.com/SuperHouse/esp-open-rtos/wiki/Crash-Dumps
 a) First ensure you have a really good power supply. This often causes issues. You might have to try different ones.
 If that does not help, this is tricky. If you believe it has something to do with this library, you can always [open an issue](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/issues/new).
 
-b) You also might get WDT (watchdog timeout of the ESP8266/ESP32 core) errors, which can also affect long-term stability. The cause might be excessive debug messages in the `tr064.cpp` file. This can be prevented by reducing the `debug_level`, e.g. to none like this:
+b) You also might get WDT (watchdog timeout of the ESP8266/ESP32 core) errors, which can also affect long-term stability. The cause might be excessive debug messages in the `tr064.cpp` file. This can be prevented by [reducing the `debug_level`](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/What-are-the-debug-levels-and-how-can-I-get-more-messages/_edit), e.g. to none like this:
 `debug_level = DEBUG_NONE;`
