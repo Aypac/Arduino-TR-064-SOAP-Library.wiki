@@ -7,11 +7,15 @@
 
 _¹ in theory, it should not be a problem to be connected via a repeater, but better be safe and exclude this._
 
+## Check hardware
+A surprising amount of problems with µControllers occurs because they overheat, don't have sufficient power supply or the peripherals are misbehaving. I strongly recommend to test the code without any peripherals, try different power supplies, and make sure the code is not using too many resources. Manually checking the temperature of the µController can also help (touching the IC).
+
 ## Debug printouts
 First of all, it is usually worth checking weather the lines you want to call are actually being called. This can easily be achieved by adding `Serial.println` directly after the command in question. Here, you can also easily check if variables really have the value you expect them to have.
 
 ## Check for error messages
 `Serial.println` the return value of the function call to see, if there is an error and if it makes sense.
+The [EspExceptionDecoder](https://github.com/me-no-dev/EspExceptionDecoder#arduino-esp8266esp32-exception-stack-trace-decoder-) can also be very helpful if working with ESP-family µControllers.
 
 ## Check the Fritz!Box log
 Check the routers log. This can be accessed via the routers UI (usually via [192.168.178.1](http://192.168.178.1) or [fritz.box](http://fritz.box)) and then 'System->Event Log'. Here, you should see entries when the ESP logs in, when a call is placed (or could not be placed and if so an exact reason why), etc. This can be a very powerful tool!
