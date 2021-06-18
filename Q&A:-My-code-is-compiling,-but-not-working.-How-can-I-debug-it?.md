@@ -10,7 +10,7 @@ _¹ in theory, it should not be a problem to be connected via a repeater, but be
 ## Check hardware
 A surprising amount of problems with µControllers occurs because they overheat, don't have sufficient power supply or the peripherals are misbehaving. I strongly recommend to test the code without any peripherals, try different power supplies, and make sure the code is not using too many resources. Manually checking the temperature of the µController can also help (touching the IC).
 
-# I get an error message
+# I get an error message or my code is not compiling
 Great! Check the [understanding error message wiki page](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Understanding-error-messages) to help you along! If you still can't make sense of it, it often helps to understand what lead up to an error and where exactly it occurred. Use [all the possible debugging option](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/What-are-the-debug-levels-and-how-can-I-get-more-messages/) to figure these things out!
 
 # I don't get an error message
