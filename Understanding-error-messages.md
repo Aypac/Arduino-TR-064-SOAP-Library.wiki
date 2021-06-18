@@ -24,7 +24,7 @@ From [first steps user guide](https://avm.de/fileadmin/user_upload/Global/Servic
 </table>
 
 ## µController errors
-For ESPs see [here](https://github.com/SuperHouse/esp-open-rtos/wiki/Crash-Dumps).
+For ESPs see [here](https://github.com/SuperHouse/esp-open-rtos/wiki/Crash-Dumps) and The [EspExceptionDecoder](https://github.com/me-no-dev/EspExceptionDecoder#arduino-esp8266esp32-exception-stack-trace-decoder-) can also be very helpful if working with ESP-family µControllers.
 
 **Possible fixes:**
 
