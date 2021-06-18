@@ -1,13 +1,10 @@
 Welcome to the Arduino-TR-064-SOAP-Library wiki!
 
-This is very early work-in-progress.
+This wiki is work-in-progress. Contributions welcome.
 
 [Here](https://aypac.github.io/Arduino-TR-064-SOAP-Library/html/class_t_r064.html) you can find the documentation of the main class.
 
-## How-To's
-* [How to create your own API call](/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-to-create-your-first-own-API-call)
-
-## Q&A / Debugging
+# FAQ / Content
 * [Q: How do I configure my router for first use?](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-How-do-I-configure-my-Fritz!Box%3F) and different questions with same answer:
     * Q: I try to connect to my router, but getting a 503 error.
     * Q: None of the examples works!
@@ -20,3 +17,4 @@ This is very early work-in-progress.
     * Q: What are the debug levels and how can I get more messages?
 * [Q: I get an error! What does it mean?](/Aypac/Arduino-TR-064-SOAP-Library/wiki/Understanding-error-messages)
 * [Q: How does the TR 064 protocol work?](/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-does-the-TR-064-protocol-work%3F)
+* [Q: How do I create my own API call?](/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-to-create-your-first-own-API-call)
