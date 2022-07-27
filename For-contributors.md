@@ -4,7 +4,7 @@ My ISP forces me to use a proprietary router without TR064. Additionally, I star
 ## Testing
 This code should run both on ESP8266 and ESP32. There are slight differences between them. So try to test them on both devices, but at the very least check if they compile.
 There are quite a few examples for the library. Try to test them if possible, but at the very least see if they compile.
-You can check the [CI](https://app.travis-ci.com/github/Aypac/Arduino-TR-064-SOAP-Library/) to see if the code and the examples compile on both ESP8266 and ESP32.
+You can check the [CI](https://app.travis-ci.com/github/Aypac/Arduino-TR-064-SOAP-Library/) to see if the code and the examples compile on both ESP8266 and ESP32, once you commit a PR.
 
 ## Issues
 Please check readme and [issue](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/issues) section.
