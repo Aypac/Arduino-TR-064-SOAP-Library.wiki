@@ -5,6 +5,7 @@ This wiki is work-in-progress. Contributions welcome.
 [Here](https://aypac.github.io/Arduino-TR-064-SOAP-Library/html/class_t_r064.html) you can find the documentation of the main class.
 
 # FAQ / Content
+* [Known issues](/Aypac/Arduino-TR-064-SOAP-Library/wiki/Known-issues)
 * [Q: How do I configure my router for first use?](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/Q&A:-How-do-I-configure-my-Fritz!Box%3F) and different questions with same answer:
     * Q: I try to connect to my router, but getting a 503 error.
     * Q: None of the examples works!
