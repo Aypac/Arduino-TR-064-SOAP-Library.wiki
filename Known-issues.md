@@ -1,0 +1,3 @@
+* Currently HTTPS authentication is not supported (but required for latest firmware version of Fritz!Box). You can try [PR #59](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/pull/59), it should work. Please let me know if it does, then I can move it into the main releases.
+* You need to set a password for the guest user. If you really don't want to, you can try [this branch](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/compare/debug_issue_30). If it solves your issue, let me know, then I can move it into the main releases.
+* Please also check the [issue tracker](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/issues)
