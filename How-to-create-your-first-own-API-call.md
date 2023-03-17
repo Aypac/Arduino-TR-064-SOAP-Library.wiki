@@ -42,7 +42,9 @@ Your first request should be to the `controlURL` of the service you want to call
 <?xml version="1.0"?>
 <s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
  <s:Header>
-  <h:InitChallenge xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1"><UserID>user_ID</UserID></h:InitChallenge >
+  <h:InitChallenge xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1">
+   <UserID>user_ID</UserID>
+  </h:InitChallenge >
  </s:Header><s:Body>
   <u:GetCommonLinkProperties xmlns:u="urn:dslforum-org:service:WANCommonInterfaceConfig:1"></u:GetCommonLinkProperties>
  </s:Body>
