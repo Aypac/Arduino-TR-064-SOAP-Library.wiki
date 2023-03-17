@@ -39,7 +39,14 @@ the full command would then be
 To debug, you can try to send manual requests from your browser to the API and check if the fbox gives the right replies. I used to do this when developing this library, using the built-in developer tools of firefox (Tab `Network` and then the little `+` in the bar=New request).
 Your first request should be to the `controlURL` of the service you want to call (see above) in the `tr64desc.xml`. I usually use `http://192.168.178.1:49000/upnp/control/wancommonifconfig1`. In that case, I use the following XML as the body:
 ```
-<?xml version="1.0"?><s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"><s:Header><h:InitChallenge xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1"><UserID>user_ID</UserID></h:InitChallenge ></s:Header><s:Body><u:GetCommonLinkProperties xmlns:u="urn:dslforum-org:service:WANCommonInterfaceConfig:1"></u:GetCommonLinkProperties></s:Body></s:Envelope>
+<?xml version="1.0"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+ <s:Header>
+  <h:InitChallenge xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1"><UserID>user_ID</UserID></h:InitChallenge >
+ </s:Header><s:Body>
+  <u:GetCommonLinkProperties xmlns:u="urn:dslforum-org:service:WANCommonInterfaceConfig:1"></u:GetCommonLinkProperties>
+ </s:Body>
+</s:Envelope>
 ```
 (Where you have to replace `user_ID` with the user you want to use). Additionally you need to set the header parameters: `CONTENT-TYPE=text/xml` and `SOAPACTION=urn:dslforum-org:service:WANCommonInterfaceConfig:1#GetCommonLinkProperties` (the latter depending on what function you want to call, see the XML of the `SCPDURL` of the service you want to use). You should get something back like:
 ```
@@ -74,15 +81,17 @@ Now you take the Nonce and Realm from it. If you trust me enough, you can genera
 ```
 <?xml version="1.0"?>
 <s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
-<s:Header><h:ClientAuth xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1">
-  <Nonce>597F3C98597A26CC</Nonce>
-  <Auth>873bebf0f89304fb8be7dda810ece682</Auth>
-  <UserID>user_ID</UserID>
-  <Realm>F!Box SOAP-Auth</Realm>
-</h:ClientAuth></s:Header>
-<s:Body>
+ <s:Header>
+  <h:ClientAuth xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1">
+   <Nonce>597F3C98597A26CC</Nonce>
+   <Auth>873bebf0f89304fb8be7dda810ece682</Auth>
+   <UserID>user_ID</UserID>
+   <Realm>F!Box SOAP-Auth</Realm>
+  </h:ClientAuth>
+ </s:Header>
+ <s:Body>
   <u:GetCommonLinkProperties xmlns:u="urn:dslforum-org:service:WANCommonInterfaceConfig:1"></u:GetCommonLinkProperties>
-</s:Body>
+ </s:Body>
 </s:Envelope>
 ```
 
@@ -91,7 +100,7 @@ where you need to replace the nonce with the one from the previous request, the 
 Once you get a `<Status>Authenticated</Status>` you should also get values back in the body, e.g. like this:
 ```
 <?xml version="1.0"?>
- <s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
 <s:Header>
 <h:NextChallenge xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1">
 <Status>Authenticated</Status>
