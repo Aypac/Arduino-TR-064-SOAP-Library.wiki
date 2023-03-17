@@ -72,7 +72,18 @@ Your first request should be to the `controlURL` of the service you want to call
 
 Now you take the Nonce and Realm from it. If you trust me enough, you can generate the required auth codes with [aypac.de/tr064_nonce.php?realm=F!Box%20SOAP-Auth&uid=user_ID&pw=superS3cret!&sn=597F3C98597A26CC](http://aypac.de/tr064_nonce.php?realm=F!Box%20SOAP-Auth&uid=user_ID&pw=superS3cret!&sn=597F3C98597A26CC). - just replace the four fields in the URL accordingly (_if you don't trust me enough you can change passwords before and after using this tool or implement your own according to the documentation_). Now, you need to do the same request again, but now with this body (where you need to make sure to use the same `<Nonce>`, `<Realm>`, `<UserID>`, and the code from the last line of that website in the `<Auth>` tag):
 ```
-<?xml version="1.0"?><s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"><s:Header><h:ClientAuth xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1"><Nonce>597F3C98597A26CC</Nonce><Auth>873bebf0f89304fb8be7dda810ece682</Auth><UserID>user_ID</UserID><Realm>F!Box SOAP-Auth</Realm></h:ClientAuth></s:Header><s:Body><u:GetCommonLinkProperties xmlns:u="urn:dslforum-org:service:WANCommonInterfaceConfig:1"></u:GetCommonLinkProperties></s:Body></s:Envelope>
+<?xml version="1.0"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<s:Header><h:ClientAuth xmlns:h="http://soap-authentication.org/digest/2001/10/" s:mustUnderstand="1">
+  <Nonce>597F3C98597A26CC</Nonce>
+  <Auth>873bebf0f89304fb8be7dda810ece682</Auth>
+  <UserID>user_ID</UserID>
+  <Realm>F!Box SOAP-Auth</Realm>
+</h:ClientAuth></s:Header>
+<s:Body>
+  <u:GetCommonLinkProperties xmlns:u="urn:dslforum-org:service:WANCommonInterfaceConfig:1"></u:GetCommonLinkProperties>
+</s:Body>
+</s:Envelope>
 ```
 
 where you need to replace the nonce with the one from the previous request, the auth code from the link above, and again your user ID.
