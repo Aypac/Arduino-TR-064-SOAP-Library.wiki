@@ -21,7 +21,7 @@
 <tr><td>Auth code</td><td>Token to authenticate yourself with the API.</td><td>Generated using nonce, realm, username, and password. See more below.</td></tr>
 </table>
 
-The general idea is to call an action of a service of your TR-064 interface. Sometimes this requires authentication, which is handled by the library.
+*High-level protocol*: The TR-064 interface offers services, which consist of groups of functions (actions). Calling an action is done by HTTP POSTing some XML to the URL associated with the service. Sometimes this requires authentication, which is handled in the background by the library.
 
 # Prerequisites
 * You know your username/ID and password
