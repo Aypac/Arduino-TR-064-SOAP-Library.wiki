@@ -1,3 +1,11 @@
+# Prerequisites
+* You know your username/ID and password
+* You know the IP address of the API
+* You have established a connection to your API and the library object is called _connection_.
+* you know what XML is
+
+**Note: ** it helps for this section to understand [how the TR 064 protocol works](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-does-the-TR-064-protocol-work%3F), but is not strictly required.
+
 # Preamble / Terms used
 
 *High-level protocol description*: The TR-064 interface offers services, which consist of groups of functions (actions). Calling an action is done by HTTP POSTing some XML to the URL associated with the service. Sometimes this requires authentication, which is handled in the background by the library.
@@ -23,13 +31,6 @@
 
 <tr><td>Auth code</td><td>Token to authenticate yourself with the API.</td><td>Generated using nonce, realm, username, and password. See more below.</td></tr>
 </table>
-
-# Prerequisites
-* You know your username/ID and password
-* You know the IP address of the API
-* You have established a connection to your API and the library object is called _connection_.
-
-**Note: ** it helps for this section to understand [how the TR 064 protocol works](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-does-the-TR-064-protocol-work%3F), but is not strictly required.
 
 # Using the arduino library
 Start at the `tr64desc` (see table above) to find an overview over the services available on your TR-064 [API](https://en.wikipedia.org/wiki/Application_programming_interface). Most browsers should display a [XML](https://en.wikipedia.org/wiki/XML)-structure. Then go to the service-element containing the serviceType-tag with a content that sound like what you want. I.e. 'urn:dslforum-org:service:WANDSLInterfaceConfig:1'. Next, check the value of the associated SCPDURL-tag. I.e. '/wandslifconfigSCPD.xml'.
