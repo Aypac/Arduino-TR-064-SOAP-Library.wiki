@@ -2,7 +2,7 @@
 * You know your username/ID and password
 * You know the IP address of the API
 * You have established a connection to your API and the library object is called _connection_.
-* you know what XML is
+* you know what [XML](https://en.wikipedia.org/wiki/XML) and XML-tags are
 
 **Note: ** it helps for this section to understand [how the TR 064 protocol works](https://github.com/Aypac/Arduino-TR-064-SOAP-Library/wiki/How-does-the-TR-064-protocol-work%3F), but is not strictly required.
 
@@ -33,7 +33,7 @@
 </table>
 
 # Using the arduino library
-Start at the `tr64desc` (see table above) to find an overview over the services available on your TR-064 [API](https://en.wikipedia.org/wiki/Application_programming_interface). Most browsers should display a [XML](https://en.wikipedia.org/wiki/XML)-structure. Then go to the service-element containing the serviceType-tag with a content that sound like what you want. I.e. 'urn:dslforum-org:service:WANDSLInterfaceConfig:1'. Next, check the value of the associated SCPDURL-tag. I.e. '/wandslifconfigSCPD.xml'.
+Start at the `tr64desc` (see table above) to find an overview over the services available on your TR-064 [API](https://en.wikipedia.org/wiki/Application_programming_interface). Most browsers should display a XML-structure. Then go to the service-element containing the serviceType-tag with a content that sound like what you want. I.e. 'urn:dslforum-org:service:WANDSLInterfaceConfig:1'. Next, check the value of the associated SCPDURL-tag. I.e. '/wandslifconfigSCPD.xml'.
 
 <img src='https://user-images.githubusercontent.com/10585956/227190007-00813377-f41c-448b-b576-5187de3fc3d7.png' width='600px' />
 
