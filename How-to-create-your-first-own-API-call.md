@@ -33,11 +33,11 @@ The general idea is to call an action of a service of your TR-064 interface. Som
 # Using the arduino library
 Start at the `tr64desc` (see table above) to find an overview over the services available on your TR-064 [API](https://en.wikipedia.org/wiki/Application_programming_interface). Most browsers should display a [XML](https://en.wikipedia.org/wiki/XML)-structure. Then go to the service-element containing the serviceType-tag with a content that sound like what you want. I.e. 'urn:dslforum-org:service:WANDSLInterfaceConfig:1'. Next, check the value of the associated SCPDURL-tag. I.e. '/wandslifconfigSCPD.xml'.
 
-<img src='https://user-images.githubusercontent.com/10585956/227190007-00813377-f41c-448b-b576-5187de3fc3d7.png' width='700px' />
+<img src='https://user-images.githubusercontent.com/10585956/227190007-00813377-f41c-448b-b576-5187de3fc3d7.png' width='600px' />
 
 Head over to the SCPDURL of the service you are interested in (e.g. https://192.168.178.1:49443/wandslifconfigSCPD.xml or http://192.168.178.1:49000/wandslifconfigSCPD.xml). You'll see what actions are available on this service.
 
-<img src='https://user-images.githubusercontent.com/10585956/227192581-e4007fca-2c16-45a0-9bdf-33bb3da9eb10.png' width='700px' />
+<img src='https://user-images.githubusercontent.com/10585956/227192581-e4007fca-2c16-45a0-9bdf-33bb3da9eb10.png' width='600px' />
 
 
 You see for instance, that in this case there is a service called 'GetInfo', so I know I could call this service with
