@@ -69,9 +69,9 @@ To put together an action that would both request  look like this:
 the full command to request the status of the internet connection would then e.g. be
 
     // In this case, we're not passing any input parameters
-    String params[][0] = {{}};
+    String params[][2] = {{}};
     // and we're requesting the status-parameter
-    String req[][1] = {{"NewStatus",""}};
+    String req[][2] = {{"NewStatus",""}};
     connection.action("urn:dslforum-org:service:WANDSLInterfaceConfig:1", "GetInfo", params, 0, req, 1);
     // The return value can be access as:
     // req[0][1]
