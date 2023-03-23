@@ -1,4 +1,7 @@
 # Preamble / Terms used
+
+*High-level protocol description*: The TR-064 interface offers services, which consist of groups of functions (actions). Calling an action is done by HTTP POSTing some XML to the URL associated with the service. Sometimes this requires authentication, which is handled in the background by the library.
+
 <table><tr><th>Name</th><th>Explanation</th><th>Where to find?</th></tr>
 <tr><td>tr64descr</td><td>An XML document with information on and all the services provided by the TR-064 interface.</td><td>For Fritz!Box typically at <a href='https://192.168.178.1:49443/tr64desc.xml' target='_blank'>https://192.168.178.1:49443/tr64desc.xml</a> and <a href='http://192.168.178.1:49000/tr64desc.xml' target='_blank'>http://192.168.178.1:49000/tr64desc.xml</a> (unless you assigned a different IP).<br />Depending on the router at different places. Check the documentation for the official auto-discovery process.</td></tr>
 
@@ -20,8 +23,6 @@
 
 <tr><td>Auth code</td><td>Token to authenticate yourself with the API.</td><td>Generated using nonce, realm, username, and password. See more below.</td></tr>
 </table>
-
-*High-level protocol*: The TR-064 interface offers services, which consist of groups of functions (actions). Calling an action is done by HTTP POSTing some XML to the URL associated with the service. Sometimes this requires authentication, which is handled in the background by the library.
 
 # Prerequisites
 * You know your username/ID and password
